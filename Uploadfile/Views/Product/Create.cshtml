@@ -1,0 +1,34 @@
+﻿@model Uploadfile.Models.Product
+
+<h2>Thêm sản phẩm</h2>
+
+<form asp-action="Create"
+      method="post"
+      enctype="multipart/form-data">
+
+    <p>
+        Tên:
+        <input asp-for="Ten" />
+    </p>
+
+    <p>
+        Giá:
+        <input asp-for="Gia" />
+    </p>
+
+    <p>
+        Hình:
+        <input type="file" name="file" />
+    </p>
+
+    <span style="color:red">
+        @ViewBag.Error
+    </span>
+
+    <br />
+
+    <button type="submit">
+        Lưu
+    </button>
+
+</form>
